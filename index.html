@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script id="kitch-recovery-redirect">
+(function(){
+ var h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search);
+ var type=h.get('type')||q.get('type');
+ if(type==='recovery'||type==='invite')location.replace('/reset-password.html'+location.search+location.hash);
+})();
+</script>
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KITCH | Restaurant Operating System</title>
 <link rel="icon" type="image/png" sizes="32x32" href="./kitch-logo.png?v=20261029">
